@@ -14,4 +14,14 @@ This is the plugin.yml for our plugin [TextToBlock](https://github.com/Project-C
 
 ***
 ## Your Main Class
-Unlike a normal Bukkit/Spigot Plugin, a plugin made with CoalesceCore cannot extend JavaPlugin in its main class. Instead of using JavaPlugin, we use CoPlugin. 
+Unlike a normal Bukkit/Spigot Plugin, a plugin made with CoalesceCore cannot extend JavaPlugin in its main class. Instead of using JavaPlugin, we use CoPlugin.
+
+    package com.coalesce.example;
+    
+    import com.coalesce.plugin.CoPlugin;
+
+    public final class Main extends CoPlugin {
+        
+    }
+***
+Rather than the usual onEnable, onDisable, and onLoad; we have onPluginEnable, onPluginDisable, and onPluginLoad. They all function the exact same way as their counterpart.
