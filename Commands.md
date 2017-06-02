@@ -1,5 +1,4 @@
 # The new Command System
-***
 We have completely redone the command system from Bukkit. Our main goal with this change was to provide an easy and fast way to add commands without having to deal with all the small checks. 
 ***
 
