@@ -26,6 +26,7 @@ public final class CoPerms extends CoPlugin {
 	@Override
 	public void onPluginDisable() {
 	
-	}```
+	}
+```
 
 The CoalesceCore will then handle the request and download the update in another thread. 
