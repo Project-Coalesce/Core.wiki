@@ -46,7 +46,7 @@ public class HelloCommand extends CoModule {
 
 	}
 ```
-In order for a module to be a module it has to extend ``CoModule``. Once extended, implement the overridden methods provided from the CoModule class. Next, we can add the default constructor, pass the instance of Main onto it and name the module. We will now start adding commands to the class.
+In order for a module to be declared a module it has to extend ``CoModule``. Once extended, implement the overridden methods provided from the CoModule class. Next, we can add the default constructor, pass the instance of Main onto it and name the module. We will now start adding commands to the class.
 
 ```java
 package com.coalesce.example;
@@ -81,30 +81,6 @@ public class HelloCommand extends CoModule {
 ```
 
 After adding the command methods into this class the last thing we need to do is register the command, which is what we're going to do in the onEnable method of this module. 
-
-```java
-package com.coalesce.example;
-
-import com.coalesce.plugin.CoModule;
-import com.coalesce.plugin.CoPlugin;
-
-public class HelloCommand extends CoModule {
-
-	public HelloCommand(CoPlugin plugin) {
-		super(plugin, "Command Module");
-	}
-
-	@Override
-	protected void onEnable() throws Exception {
-
-	}
-
-	@Override
-	protected void onDisable() throws Exception {
-
-	}
-```
-In order for a module to be a module it has to extend ``CoModule``. Once extended, implement the overridden methods provided from the CoModule class. Next, we can add the default constructor, pass the instance of Main onto it and name the module. We will now start adding commands to the class.
 
 ```java
 package com.coalesce.example;
