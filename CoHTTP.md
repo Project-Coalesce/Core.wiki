@@ -31,7 +31,7 @@ public class ExampleCoHTTP {
             } catch (InterruptedException | ExecutionException e) {
                 e.printStackTrace();
             }
-        }, command -> command.run());
+        }, Runnable::run);
     }
 }
 ```
@@ -69,7 +69,7 @@ public class ExampleCoHTTP {
             } catch (InterruptedException | ExecutionException e) {
                 e.printStackTrace();
             }
-        }, command -> command.run());
+        }, Runnable::run);
     }
 }
 ```
